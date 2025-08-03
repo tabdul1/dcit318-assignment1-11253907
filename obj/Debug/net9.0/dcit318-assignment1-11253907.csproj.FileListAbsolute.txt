@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\bin\Debug\net9.0\dcit318-assignment1-11253907.exe
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\bin\Debug\net9.0\dcit318-assignment1-11253907.deps.json
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\bin\Debug\net9.0\dcit318-assignment1-11253907.runtimeconfig.json
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\bin\Debug\net9.0\dcit318-assignment1-11253907.dll
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\bin\Debug\net9.0\dcit318-assignment1-11253907.pdb
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\obj\Debug\net9.0\dcit318-assignment1-11253907.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\obj\Debug\net9.0\dcit318-assignment1-11253907.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\obj\Debug\net9.0\dcit318-assignment1-11253907.AssemblyInfo.cs
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\obj\Debug\net9.0\dcit318-assignment1-11253907.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\obj\Debug\net9.0\dcit318-assignment1-11253907.dll
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\obj\Debug\net9.0\refint\dcit318-assignment1-11253907.dll
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\obj\Debug\net9.0\dcit318-assignment1-11253907.pdb
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\obj\Debug\net9.0\dcit318-assignment1-11253907.genruntimeconfig.cache
+C:\Users\Dell\Desktop\dcit318-assignment1-11253907\dcit318-assignment1-11253907\obj\Debug\net9.0\ref\dcit318-assignment1-11253907.dll
